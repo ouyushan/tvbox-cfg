@@ -1,6 +1,6 @@
 # 配置源健康状态
 
-生成时间：2026-11-29
+生成时间：2026-11-30
 
 ## iptv-api 聚合(Guovin)
 - 主地址：`https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u` → **ok**
@@ -83,7 +83,7 @@
 
 ## 肥猫(frjbox)
 - 主地址：`https://raw.githubusercontent.com/kunkka1986/my.img/main/frjbox.json` → **ok**
-- 镜像：`https://cdn.jsdelivr.net/gh/kunkka1986/my.img@main/frjbox.json` → ok
+- 镜像：`https://cdn.jsdelivr.net/gh/kunkka1986/my.img@main/frjbox.json` → dead
 
 ## hackyjso(jzy)
 - 主地址：`https://raw.githubusercontent.com/hackyjso/box/main/jzy.txt` → **ok**
