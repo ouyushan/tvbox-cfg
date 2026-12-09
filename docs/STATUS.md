@@ -1,6 +1,6 @@
 # 配置源健康状态
 
-生成时间：2026-12-08
+生成时间：2026-12-09
 
 ## iptv-api 聚合(Guovin)
 - 主地址：`https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u` → **ok**
@@ -47,7 +47,7 @@
 
 ## 歧人知道(fan)
 - 主地址：`https://raw.githubusercontent.com/qirenzhidao/tvbox18/main/fan.json` → **ok**
-- 镜像：`https://cdn.jsdelivr.net/gh/qirenzhidao/tvbox18@main/fan.json` → ok
+- 镜像：`https://cdn.jsdelivr.net/gh/qirenzhidao/tvbox18@main/fan.json` → dead
 
 ## 歧人知道(fongmi)
 - 主地址：`https://raw.githubusercontent.com/qirenzhidao/tvbox18/main/fongmi.json` → **ok**
