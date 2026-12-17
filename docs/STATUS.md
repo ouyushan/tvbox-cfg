@@ -51,7 +51,7 @@
 
 ## 歧人知道(fongmi)
 - 主地址：`https://raw.githubusercontent.com/qirenzhidao/tvbox18/main/fongmi.json` → **ok**
-- 镜像：`https://cdn.jsdelivr.net/gh/qirenzhidao/tvbox18@main/fongmi.json` → dead
+- 镜像：`https://cdn.jsdelivr.net/gh/qirenzhidao/tvbox18@main/fongmi.json` → ok
 
 ## 香雅情(XYQ)
 - 主地址：`https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json` → **ok**
