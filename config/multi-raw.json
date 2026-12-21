@@ -71,10 +71,6 @@
     {
       "url": "https://raw.githubusercontent.com/noimank/tvbox/main/tvboxmuti.json",
       "name": "18-noimank 多仓"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json",
-      "name": "19-CatVod 官方 Spider 配置"
     }
   ]
 }

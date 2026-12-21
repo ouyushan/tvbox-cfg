@@ -1,6 +1,6 @@
 # 配置源健康状态
 
-生成时间：2026-12-20
+生成时间：2026-12-21
 
 ## iptv-api 聚合(Guovin)
 - 主地址：`https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u` → **ok**
@@ -95,8 +95,8 @@
 - 镜像：`https://cdn.jsdelivr.net/gh/noimank/tvbox@main/tvboxmuti.json` → ok
 
 ## CatVod 官方 Spider 配置
-- 主地址：`https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json` → **ok**
-- 镜像：`https://cdn.jsdelivr.net/gh/FongMi/CatVodSpider@main/json/config.json` → ok
+- 主地址：`https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json` → **dead**
+- 镜像：`https://cdn.jsdelivr.net/gh/FongMi/CatVodSpider@main/json/config.json` → dead
 
 ## 清宁接口合集
 - 主地址：`https://raw.githubusercontent.com/Zhou-Li-Bin/Tvbox-QingNing/main/README.md` → **ok**
