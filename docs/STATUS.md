@@ -66,8 +66,8 @@
 - 镜像：`https://cdn.jsdelivr.net/gh/guot55/yg@main/max.json` → ok
 
 ## DXAW(0)
-- 主地址：`https://raw.githubusercontent.com/dxawi/0/main/0.json` → **ok**
-- 镜像：`https://cdn.jsdelivr.net/gh/dxawi/0@main/0.json` → ok
+- 主地址：`https://raw.githubusercontent.com/dxawi/0/main/0.json` → **dead**
+- 镜像：`https://cdn.jsdelivr.net/gh/dxawi/0@main/0.json` → dead
 
 ## 猫影视(000)
 - 主地址：`https://raw.githubusercontent.com/maoystv/6/main/000.json` → **ok**
